@@ -4,6 +4,12 @@ O Trilha Saúde é um projeto acadêmico demonstrativo para acompanhamento da jo
 
 Este guia ensina a instalar e utilizar o sistema localmente no seu computador.
 
+## 🎥 Vídeo de apresentação
+
+[![Pitch Trilha Saúde]
+https://youtu.be/2prPEENlNXE?si=A8RAEcyWPJXPBvCR
+
+
 ## 1. Pré-requisitos
 
 Antes de começar, instale:
