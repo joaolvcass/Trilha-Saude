@@ -6,7 +6,7 @@ Este guia ensina a instalar e utilizar o sistema localmente no seu computador.
 
 ## 🎥 Vídeo de apresentação
 
-[![Pitch Trilha Saúde]
+[Pitch Trilha Saúde]
 https://youtu.be/2prPEENlNXE?si=A8RAEcyWPJXPBvCR
 
 
